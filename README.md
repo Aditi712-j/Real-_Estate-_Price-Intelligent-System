@@ -14,7 +14,7 @@ A web app that predicts house sale prices using Polynomial Regression with Cross
 - Streamlit
 
 ## 🚀 Live Demo
-
+https://real-estate-price-intelligent-system-zeaavkujrb9gn2jmhybntx.streamlit.app/
 
 ## 📁 Project Structure
 - app.py — Streamlit web app
