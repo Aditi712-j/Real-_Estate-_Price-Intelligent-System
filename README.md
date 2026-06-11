@@ -1,2 +1,22 @@
-# Real-_Estate-_Price-Intelligent-System
-Real Estate Price Intelligence System End-to-end ML project for predicting house prices using regression. Includes data collection, cleaning, EDA, model building, and optimization. Built with Python, Pandas, and Scikit-learn, achieving an R² score of 0.77. Deployed as a Streamlit web app via GitHub.
+# 🏠 Real Estate Price Intelligence System
+
+A web app that predicts house sale prices using Polynomial Regression with Cross Validation.
+
+## 📊 Project Overview
+- Dataset: 1460 properties, 80+ features
+- Model: Polynomial Regression Pipeline
+- R² Score: 0.77
+
+## 🛠️ Tech Stack
+- Python
+- Pandas & NumPy
+- Scikit-learn
+- Streamlit
+
+## 🚀 Live Demo
+
+
+## 📁 Project Structure
+- app.py — Streamlit web app
+- clean_analysis.ipynb — Data analysis & model
+- model.pkl — Saved model
