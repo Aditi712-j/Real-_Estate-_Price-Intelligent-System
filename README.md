@@ -18,5 +18,5 @@ https://real-estate-price-intelligent-system-zeaavkujrb9gn2jmhybntx.streamlit.ap
 
 ## 📁 Project Structure
 - app.py — Streamlit web app
-- clean_analysis.ipynb — Data analysis & model
+- analysis.ipynb — Data analysis & model
 - model.pkl — Saved model
