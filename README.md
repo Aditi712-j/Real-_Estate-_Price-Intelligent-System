@@ -1,6 +1,6 @@
 # 🏠 Real Estate Price Intelligence System
 
-A web app that predicts house sale prices using Polynomial Regression with Cross Validation.
+A machine learning model for predicting house sale prices using Polynomial Regression with Cross-Validation, deployed as a simple web app for user interaction.
 
 ## 📊 Project Overview
 - Dataset: 1460 properties, 80+ features
